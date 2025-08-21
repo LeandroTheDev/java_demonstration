@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Chat</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        #messages { border: 1px solid #ccc; padding: 10px; height: 300px; overflow-y: scroll; }
+        #inputMessage { width: 80%; }
+        button { width: 18%; }
+    </style>
+</head>
+<body>
+    <h1>Simple Chat</h1>
+
+    <pre id="messages"></pre>
+
+    <input type="text" id="inputMessage" placeholder="Type your message" />
+    <button onclick="sendMessage()">Send</button>
+
+    <script>
+        const messagesDiv = document.getElementById('messages');
+        const inputMessage = document.getElementById('inputMessage');
+
+        // Load messages from the server
+        async function loadMessages() {
+            const res = await fetch('/messages');
+            const data = await res.text();
+            messagesDiv.textContent = data;
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        // Send message to the server
+        async function sendMessage() {
+            const msg = inputMessage.value.trim();
+            if (!msg) return;
+
+            await fetch('/send', {
+                method: 'POST',
+                headers: { 'Content-Type': 'text/plain' },
+                body: msg
+            });
+
+            inputMessage.value = '';
+            loadMessages();
+        }
+
+        // Refresh messages every 2 seconds
+        setInterval(loadMessages, 2000);
+
+        // Load messages initially
+        loadMessages();
+    </script>
+</body>
+</html>
