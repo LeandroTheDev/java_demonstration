@@ -1,4 +1,4 @@
-# Java HTTP Server (Pure Java)
+# Java HTTP Server
 This is a minimal HTTP server written in pure Java, without any external frameworks.  
 It uses `ServerSocket` to listen for incoming connections and responds with a simple HTML page.  
 

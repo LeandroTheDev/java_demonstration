@@ -1,4 +1,4 @@
-# Simple Java Chat Server
+# Java Simple Chat Server
 A lightweight chat server written in Java that serves a simple HTML front-end and allows multiple clients to send and receive messages in real-time.
 
 ---
@@ -29,8 +29,6 @@ chat-server/
 ---
 
 ## Requirements
-
-- Java 8 or higher
 - Web browser (Chrome, Firefox, Edge, etc.)
 
 ---
