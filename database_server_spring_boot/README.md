@@ -6,7 +6,7 @@ It comes with a basic structure, dependency management via Maven, and support fo
 🛠️ Requirements
 
 - **Java 17+** (LTS recommended)  
-- **Maven 3.9+**  
+- **Maven**  
   - [Download Maven](https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip)  
   - Add `bin` folder to your `PATH` after extracting the zip.  
   - Check installation: ``mvn -v``
@@ -21,11 +21,4 @@ Once the application is running, open your browser or use curl:
 
 - GET http://localhost:8080/contacts
 - GET http://localhost:8080/add-contact
-
-### 🛠️ Tech Stack
-Spring Boot
-
-Java 17+
-
-Maven 3.9+
 
