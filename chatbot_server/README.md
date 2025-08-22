@@ -28,7 +28,7 @@ chat-server/
 
 ---
 
-## Requirements
+## 🛠️ Requirements
 - Web browser (Chrome, Firefox, Edge, etc.)
 
 ---

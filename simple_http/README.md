@@ -4,18 +4,6 @@ It uses `ServerSocket` to listen for incoming connections and responds with a si
 
 ---
 
-## 📂 Project Structure
-
-src/
-├── HttpServer.java
-└── Main.java
-
-
-- **HttpServer.java** → contains the server logic (socket handling, request parsing, and response writing).  
-- **Main.java** → entry point of the application, responsible for starting the server.  
-
----
-
 ## ▶️ How to Run
 
 1. Run the script ``run.sh``
